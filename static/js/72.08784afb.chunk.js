@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkbegin_router=globalThis.webpackChunkbegin_router||[]).push([[72],{259(i,s,e){e.r(s),e.d(s,{default:()=>d});e(43);const t=e.p+"static/media/audi1.956b3cc89234221d5404.jpg";var c=e(579);const d=()=>(0,c.jsxs)("div",{children:[(0,c.jsx)("h2",{children:"Audi"}),(0,c.jsx)("img",{style:{width:"100%",height:"100%"},src:t,alt:"Audi"})]})}}]);
+//# sourceMappingURL=72.08784afb.chunk.js.map
